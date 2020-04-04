@@ -59,6 +59,54 @@
 ]
 ```
 
+### Profile
+```
+[
+  {
+    "id": "name",
+    "type": "string",
+    "default": ""
+  },
+  {
+    "id": "children",
+    "type": "number",
+    "default": 0
+  },
+  {
+    "id": "housemates",
+    "type": "number",
+    "default": 0
+  },
+  {
+    "id": "accomodation",
+    "type": "select",
+    "default": "house",
+    "options": ["apartment", "house", "cabin", "tent"]
+  },
+  {
+    "id": "location",
+    "type": "select",
+    "default": "city",
+    "options": ["city", "countryside", "coast", "mountains"]
+  },
+  {
+    "id": "garden",
+    "type": "boolean",
+    "default": false
+  },
+  {
+    "id": "terrace",
+    "type": "boolean",
+    "default": false
+  },
+  {
+    "id": "netflix",
+    "type": "boolean",
+    "default": false
+  }
+]
+```
+
 ### User profile
 ```
 {
