@@ -1,0 +1,7 @@
+### Actions
+```
+[
+  {"id": 1, "title": "Title 1"},
+  {"id": 2, "title": "Title 2"}
+]
+```
