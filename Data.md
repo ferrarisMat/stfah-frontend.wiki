@@ -48,5 +48,20 @@
 ]
 ```
 
+### User profile
+```
+{
+  "name": "Molly Weasley",
+  "children": 7,
+  "housemates": 8,
+  "accommodation": "house",
+  "location": "countryside",
+  "garden": true,
+  "terrace": true,
+  "netflix": true
+}
+```
+
 ### User data
+```
 ```
