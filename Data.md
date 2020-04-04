@@ -42,7 +42,7 @@
     "name": "Tour en jogging"
   },
   {
-    "id": "videogame",
+    "id": "videogames",
     "name": "Temps passé à jouer aux jeux-vidéos"
   }
 ]
@@ -64,4 +64,36 @@
 
 ### User data
 ```
+[
+  {
+    "date": "2020-04-04T09:15:30.813Z",
+    "action": "netflix",
+    "value": 3
+  },
+  {
+    "date": "2020-04-04T09:15:30.813Z",
+    "action": "supermarket",
+    "value": true
+  },
+  {
+    "date": "2020-04-04T09:15:30.813Z",
+    "action": "jogging",
+    "value": 56
+  },
+  {
+    "date": "2020-04-03T09:15:30.813Z",
+    "action": "netflix",
+    "value": 5
+  },
+  {
+    "date": "2020-04-03T09:15:30.813Z",
+    "action": "videogames",
+    "value": 3
+  },
+  {
+    "date": "2020-04-02T09:15:30.813Z",
+    "action": "netflix",
+    "value": 4
+  }
+]
 ```
