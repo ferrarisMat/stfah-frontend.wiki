@@ -21,7 +21,7 @@
   },
   {
     "id": "dog",
-    "name": "walking the do",
+    "name": "walking the dog",
     "scorePerUnit": -150,
     "type": "boolean"
   },
