@@ -3,47 +3,58 @@
 [
   {
     "id": "steps",
-    "name": "Nombre de pas"
+    "name": "Amount of steps",
+    "scorePerUnit": 0.5
   },
   {
     "id": "netflix",
-    "name": "Heures passées devant Netflix"
+    "name": "Watching Netflix",
+    "scorePerUnit": 50
   },
   {
     "id": "supermarket",
-    "name": "Sortie au supermarché"
+    "name": "Go shopping",
+    "scorePerUnit": -300
   },
   {
     "id": "dog",
-    "name": "Promenade du chien"
+    "name": "walking the do",
+    "scorePerUnit": -150
   },
   {
     "id": "sleep",
-    "name": "Heures de sommeil"
+    "name": "Hours of sleep",
+    "scorePerUnit": 30
   },
   {
     "id": "terrace",
-    "name": "Temps passé sur votre terrasse"
+    "name": "Spending time on the terrace",
+    "scorePerUnit": 20
   },
   {
     "id": "garden",
-    "name": "Temps passé au jardin"
+    "name": "Gardening",
+    "scorePerUnit": 30
   },
   {
     "id": "medical",
-    "name": "Rendez-vous médical"
+    "name": "Medical appointment",
+    "scorePerUnit": -200
   },
   {
     "id": "bike",
-    "name": "Sortie à vélo"
+    "name": "Bike ride",
+    "scorePerUnit": -10
   },
   {
     "id": "jogging",
-    "name": "Tour en jogging"
+    "name": "Jogging",
+    "scorePerUnit": -20
   },
   {
     "id": "videogames",
-    "name": "Temps passé à jouer aux jeux-vidéos"
+    "name": "Playing video games",
+    "scorePerUnit": 1
   }
 ]
 ```
